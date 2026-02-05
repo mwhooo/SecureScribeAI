@@ -1,0 +1,10 @@
+SecureScribe AI - Private, local AI writing assistant for LibreOffice Writer.
+
+Integrates local LLM capabilities (LMStudio or Ollama) with complete privacy - all processing happens on your machine.
+
+Features include:
+- Text generation and completion
+- Text summarization
+- Text improvement (grammar, style, clarity)
+
+Requires either LMStudio or Ollama running on localhost.
